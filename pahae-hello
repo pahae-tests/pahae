@@ -1,0 +1,2 @@
+#!/bin/sh
+printf 'Bonjour %s !\n' "${1:-tout le monde}"
